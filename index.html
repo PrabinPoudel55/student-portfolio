@@ -2,120 +2,198 @@
 <html lang="en">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My Portfolio</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <link rel="stylesheet" href="style.css">
+  <title>Prabin Portfolio</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- AOS Animation -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
 </head>
 
 <body>
 
   <!-- Navbar -->
   <nav>
-    <h1>Prabin</h1>
+
+    <h1 class="logo">Prabin</h1>
 
     <ul>
       <li><a href="#about">About</a></li>
       <li><a href="#skills">Skills</a></li>
       <li><a href="#projects">Projects</a></li>
+      <li><a href="#stats">Stats</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
 
-    <button id="darkModeBtn">🌙</button>
+    <div class="nav-right">
+
+      <!-- Dark Mode -->
+      <button id="darkModeBtn">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+
+      <!-- Hamburger -->
+      <div class="menu-toggle">
+        ☰
+      </div>
+
+    </div>
+
   </nav>
 
   <!-- Hero Section -->
   <section class="hero">
 
-  <img src="assets/profile.jpg" alt="profile" class="profile-img">
+    <img src="assets/profile.jpg" alt="profile" class="profile-img" />
 
-  <h2>Hello, I am Prabin</h2>
+    <h2>Hello, I am Prabin</h2>
 
-  <p>Aspiring MERN Stack Developer</p>
+    <p id="typing"></p>
 
-</section>
+    <div class="hero-icons">
+
+      <a href="https://github.com/PrabinPoudel55" target="_blank">
+        <i class="fa-brands fa-github"></i>
+      </a>
+
+      <a href="#">
+        <i class="fa-brands fa-linkedin"></i>
+      </a>
+
+      <a href="#">
+        <i class="fa-brands fa-instagram"></i>
+      </a>
+
+    </div>
+
+  </section>
 
   <!-- About -->
-  <section id="about">
+  <section id="about" data-aos="fade-up">
+
     <h2>About Me</h2>
 
     <p>
-      I am learning full stack web development using MERN Stack.
+      I am learning full stack web development using the MERN Stack.
+      I love creating responsive and interactive websites.
     </p>
+
   </section>
 
   <!-- Skills -->
-  <div class="skills-container">
+  <section id="skills" data-aos="fade-right">
 
-  <div class="card">HTML</div>
-  <div class="card">CSS</div>
-  <div class="card">JavaScript</div>
-  <div class="card">React</div>
-  <div class="card">Git & GitHub</div>
+    <h2>Skills</h2>
 
-</div>
+    <div class="skills-container">
+
+      <div class="card">
+        <i class="fa-brands fa-html5"></i>
+        <h3>HTML</h3>
+      </div>
+
+      <div class="card">
+        <i class="fa-brands fa-css3-alt"></i>
+        <h3>CSS</h3>
+      </div>
+
+      <div class="card">
+        <i class="fa-brands fa-js"></i>
+        <h3>JavaScript</h3>
+      </div>
+
+      <div class="card">
+        <i class="fa-brands fa-git-alt"></i>
+        <h3>Git</h3>
+      </div>
+
+    </div>
+
+  </section>
 
   <!-- Projects -->
-  <section id="projects">
+  <section id="projects" data-aos="zoom-in">
 
-  <h2>Projects</h2>
+    <h2>Projects</h2>
 
-  <div class="project-card">
+    <div class="projects-container" id="repoContainer">
 
-    <h3>Portfolio Website</h3>
+      <!-- GitHub repos will come here -->
 
-    <p>
-      Responsive portfolio website using HTML CSS JavaScript.
-    </p>
+    </div>
 
-  </div>
+  </section>
 
-  <div class="project-card">
+  <!-- Statistics -->
+  <section id="stats" data-aos="fade-up">
 
-    <h3>Todo App</h3>
+    <h2>Statistics</h2>
 
-    <p>
-      Simple todo application with CRUD functionality.
-    </p>
+    <div class="stats-container">
 
-  </div>
+      <div class="stat-box">
+        <h3 class="counter" data-target="10">0</h3>
+        <p>Projects</p>
+      </div>
 
-</section>
+      <div class="stat-box">
+        <h3 class="counter" data-target="500">0</h3>
+        <p>Hours Coding</p>
+      </div>
+
+      <div class="stat-box">
+        <h3 class="counter" data-target="20">0</h3>
+        <p>GitHub Commits</p>
+      </div>
+
+    </div>
+
+  </section>
 
   <!-- Contact -->
-  <section id="contact">
+  <section id="contact" data-aos="fade-left">
+
     <h2>Contact Me</h2>
 
     <form id="contactForm">
 
-      <input type="text" placeholder="Your Name" id="name">
+      <input type="text" placeholder="Your Name" id="name" />
 
-      <input type="email" placeholder="Your Email" id="email">
+      <input type="email" placeholder="Your Email" id="email" />
 
-      <textarea placeholder="Message"></textarea>
+      <textarea placeholder="Message" id="message"></textarea>
 
-      <button type="submit">Send</button>
+      <button type="submit">Send Message</button>
 
     </form>
+
   </section>
-
-  <section>
-
-  <h2>Social Links</h2>
-
-  <a href="https://github.com/PrabinPoudel55" target="_blank">
-    GitHub
-  </a>
-
-</section>
 
   <!-- Footer -->
   <footer>
+
     <p>© 2026 Prabin Portfolio</p>
+
   </footer>
 
+  <!-- AOS JS -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <!-- EmailJS -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+
+  <!-- JS -->
   <script src="script.js"></script>
 
 </body>
+
 </html>
